@@ -1,3 +1,4 @@
+
 name: Maven Calculator CI
 
 on:
@@ -21,11 +22,8 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
-      - name: Build Project
+      - name: Build and Run Tests
         run: mvn clean package
-
-      - name: Run JUnit Tests
-        run: mvn test
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
