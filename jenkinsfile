@@ -41,7 +41,7 @@ pipeline {
                 echo 'Performing SonarQube Analysis'
 
                 withSonarQubeEnv('SonarQube-Local') {
-                    bat 'mvn sonar:sonar -Dsonar.projectKey=guru -Dsonar.projectName=guru'
+                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.0.0.4389:sonar -Dsonar.projectKey=guru -Dsonar.projectName=guru'
                 }
             }
         }
@@ -49,7 +49,6 @@ pipeline {
         stage('Archive JAR') {
             steps {
                 echo 'Archiving Maven JAR'
-
                 archiveArtifacts artifacts: 'target/*.jar',
                                  allowEmptyArchive: true
             }
