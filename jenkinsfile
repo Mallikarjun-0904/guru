@@ -48,6 +48,7 @@ pipeline {
         stage('Archive JAR') {
             steps {
                 echo 'Archiving Maven JAR'
+
                 archiveArtifacts artifacts: 'target/*.jar',
                                  allowEmptyArchive: true
             }
@@ -58,6 +59,7 @@ pipeline {
         success {
             echo 'Build, JUnit and SonarQube Analysis Successful!'
         }
+
         failure {
             echo 'Pipeline Failed. Check Console Output.'
         }
