@@ -15,8 +15,8 @@
 
         <junit.version>5.12.2</junit.version>
 
-        <sonar.projectKey>guru</sonar.projectKey>
-        <sonar.projectName>guru</sonar.projectName>
+        <sonar.projectKey>raj</sonar.projectKey>
+        <sonar.projectName>raj</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
         <sonar.sources>src/main/java</sonar.sources>
         <sonar.tests>src/test/java</sonar.tests>
